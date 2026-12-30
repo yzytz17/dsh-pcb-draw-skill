@@ -1,0 +1,12 @@
+# DeepSeek Harness skill-only bundle for the pcb-draw skill.
+#
+# Registers nothing but a filesystem Skill provider whose root is the `skills/`
+# directory packaged with this npm identity, resolved from the installed profile
+# (never as a path concatenated onto baseUrl).
+- insert:
+    - id: pcb-draw-skill-filesystem
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: pcb-draw-plugin
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-pcb-draw-skill/package.json')), 'skills')

@@ -1,0 +1,68 @@
+{
+  "name": "buck_3v3",
+  "title": "5V to 3.3V buck, 1A",
+  "size": [40, 30],
+  "layers": 2,
+  "fab": "jlcpcb",
+  "thickness": 1.6,
+  "components": [
+    {
+      "ref": "J1", "footprint": "PinHeader_1x04_P2.54mm_Vertical",
+      "value": "HDR-4", "at": [9, 27], "angle": 90,
+      "note": "pads run along +x after a 90 deg placement",
+      "pins": {"1": "VIN", "2": "GND", "3": "VOUT", "4": "EN"}
+    },
+    {
+      "ref": "U1", "footprint": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "value": "BUCK-1A", "at": [25, 19], "angle": 0,
+      "pins": {"1": "SW", "2": "SW", "3": "GND", "4": "FB",
+               "5": "EN", "6": "VIN", "7": "VIN", "8": "BST"}
+    },
+    {
+      "ref": "C1", "footprint": "0805", "value": "10uF", "at": [14, 21], "angle": 90,
+      "pins": {"1": "VIN", "2": "GND"}
+    },
+    {
+      "ref": "C2", "footprint": "0805", "value": "22uF", "at": [36, 24], "angle": 90,
+      "pins": {"1": "VOUT", "2": "GND"}
+    },
+    {
+      "ref": "C3", "footprint": "0603", "value": "100nF", "at": [25, 24], "angle": 0,
+      "pins": {"1": "VIN", "2": "GND"}
+    },
+    {
+      "ref": "C4", "footprint": "0603", "value": "100nF", "at": [20, 14], "angle": 0,
+      "pins": {"1": "BST", "2": "SW"}
+    },
+    {
+      "ref": "R1", "footprint": "0603", "value": "100k", "at": [21, 11], "angle": 0,
+      "pins": {"1": "VOUT", "2": "FB"}
+    },
+    {
+      "ref": "R2", "footprint": "0603", "value": "33k", "at": [27, 11], "angle": 0,
+      "pins": {"1": "FB", "2": "GND"}
+    },
+    {
+      "ref": "D1", "footprint": "SOD-323", "value": "BAT54", "at": [31, 15], "angle": 0,
+      "pins": {"1": "SW", "2": "GND"}
+    },
+    {
+      "ref": "L1", "footprint": "1206", "value": "4.7uH", "at": [32, 21], "angle": 90,
+      "pins": {"1": "SW", "2": "VOUT"}
+    }
+  ],
+  "nets": {
+    "VIN":  {"voltage": 5, "current": 1.0},
+    "VOUT": {"voltage": 3.3, "current": 1.0},
+    "SW":   {"voltage": 5, "current": 1.2},
+    "FB":   {"voltage": 0.8},
+    "EN":   {"voltage": 5},
+    "BST":  {"voltage": 8},
+    "GND":  {}
+  },
+  "route": {"order": ["GND", "VIN", "SW", "VOUT", "FB", "EN", "BST"]},
+  "pour": [],
+  "mounting_holes": [[8, 8], [42, 8]],
+  "texts": [{"text": "V1", "at": [25, 33], "size": 1.2}]
+}
+

@@ -1,0 +1,3227 @@
+{
+  "generated_from": "KiCad official kicad-footprints (master)",
+  "footprints": [
+    {
+      "key": "R_0402_1005Metric",
+      "library": "Resistor_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Resistor_SMD.pretty/R_0402_1005Metric.kicad_mod",
+      "description": "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "w": 0.54,
+          "h": 0.64,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "w": 0.54,
+          "h": 0.64,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.153641, -0.38, 0.153641, -0.38],
+          [-0.153641, 0.38, 0.153641, 0.38]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": [
+          [-0.525, -0.27, 0.525, 0.27]
+        ]
+      },
+      "courtyard": [-0.93, -0.47, 0.93, 0.47],
+      "body": [-0.525, -0.27, 0.525, 0.27],
+      "pins_count": 2
+    },
+    {
+      "key": "R_0603_1608Metric",
+      "library": "Resistor_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+      "description": "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.825,
+          "y": 0.0,
+          "w": 0.8,
+          "h": 0.95,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.825,
+          "y": 0.0,
+          "w": 0.8,
+          "h": 0.95,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.237258, -0.5225, 0.237258, -0.5225],
+          [-0.237258, 0.5225, 0.237258, 0.5225]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": [
+          [-0.8, -0.4125, 0.8, 0.4125]
+        ]
+      },
+      "courtyard": [-1.48, -0.73, 1.48, 0.73],
+      "body": [-0.8, -0.4125, 0.8, 0.4125],
+      "pins_count": 2
+    },
+    {
+      "key": "R_0805_2012Metric",
+      "library": "Resistor_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Resistor_SMD.pretty/R_0805_2012Metric.kicad_mod",
+      "description": "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9125,
+          "y": 0.0,
+          "w": 1.025,
+          "h": 1.4,
+          "rratio": 0.243902,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9125,
+          "y": 0.0,
+          "w": 1.025,
+          "h": 1.4,
+          "rratio": 0.243902,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.227064, -0.735, 0.227064, -0.735],
+          [-0.227064, 0.735, 0.227064, 0.735]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": [
+          [-1.0, -0.625, 1.0, 0.625]
+        ]
+      },
+      "courtyard": [-1.68, -0.95, 1.68, 0.95],
+      "body": [-1.0, -0.625, 1.0, 0.625],
+      "pins_count": 2
+    },
+    {
+      "key": "R_1206_3216Metric",
+      "library": "Resistor_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "description": "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.4625,
+          "y": 0.0,
+          "w": 1.125,
+          "h": 1.75,
+          "rratio": 0.222222,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.4625,
+          "y": 0.0,
+          "w": 1.125,
+          "h": 1.75,
+          "rratio": 0.222222,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.727064, -0.91, 0.727064, -0.91],
+          [-0.727064, 0.91, 0.727064, 0.91]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": [
+          [-1.6, -0.8, 1.6, 0.8]
+        ]
+      },
+      "courtyard": [-2.28, -1.13, 2.28, 1.13],
+      "body": [-1.6, -0.8, 1.6, 0.8],
+      "pins_count": 2
+    },
+    {
+      "key": "SOT-23",
+      "library": "Package_TO_SOT_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+      "description": "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "w": 1.475,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "w": 1.475,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "w": 1.475,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.76, -1.56, 0.76, -1.56],
+          [-0.76, -1.51, -0.76, -1.56],
+          [-0.76, 0.39, -0.76, -0.39],
+          [-0.76, 1.56, -0.76, 1.51],
+          [0.76, -1.56, 0.76, -0.56],
+          [0.76, 0.56, 0.76, 1.56],
+          [0.76, 1.56, -0.76, 1.56]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-1.93, -1.7, 1.93, 1.7],
+      "body": [-0.65, -1.45, 0.65, 1.45],
+      "pins_count": 3
+    },
+    {
+      "key": "SOT-23-6",
+      "library": "Package_TO_SOT_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+      "description": "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "w": 1.325,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-0.91, -1.56, 0.91, -1.56],
+          [-0.91, -1.51, -0.91, -1.56],
+          [-0.91, 1.56, -0.91, 1.51],
+          [0.91, -1.56, 0.91, -1.51],
+          [0.91, 1.51, 0.91, 1.56],
+          [0.91, 1.56, -0.91, 1.56]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-2.05, -1.7, 2.05, 1.7],
+      "body": [-0.8, -1.45, 0.8, 1.45],
+      "pins_count": 6
+    },
+    {
+      "key": "SOT-223-3_TabPin2",
+      "library": "Package_TO_SOT_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_TO_SOT_SMD.pretty/SOT-223-3_TabPin2.kicad_mod",
+      "description": "module CMS SOT223 4 pins",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.15,
+          "y": -2.3,
+          "w": 2.0,
+          "h": 1.5,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.15,
+          "y": 0.0,
+          "w": 2.0,
+          "h": 1.5,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 3.15,
+          "y": 0.0,
+          "w": 2.0,
+          "h": 3.8,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.15,
+          "y": 2.3,
+          "w": 2.0,
+          "h": 1.5,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.85, -3.41, 1.91, -3.41],
+          [-1.85, 3.41, 1.91, 3.41],
+          [1.91, -3.41, 1.91, -2.15],
+          [1.91, 3.41, 1.91, 2.15]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.85, -2.35, -1.85, 3.35],
+          [-1.85, -2.35, -0.85, -3.35],
+          [-1.85, 3.35, 1.85, 3.35],
+          [-0.85, -3.35, 1.85, -3.35],
+          [1.85, -3.35, 1.85, 3.35]
+        ],
+        "rects": []
+      },
+      "courtyard": [-4.4, -3.6, 4.4, 3.6],
+      "body": [-1.85, -3.35, 1.85, 3.35],
+      "pins_count": 4
+    },
+    {
+      "key": "SOIC-8_3.9x4.9mm_P1.27mm",
+      "library": "Package_SO",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+      "description": "SOIC, 8 Pin (JEDEC MS-012AA, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_8.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.06, -2.56, 2.06, -2.56],
+          [-2.06, -2.465, -2.06, -2.56],
+          [-2.06, 2.56, -2.06, 2.465],
+          [2.06, -2.56, 2.06, -2.465],
+          [2.06, 2.465, 2.06, 2.56],
+          [2.06, 2.56, -2.06, 2.56]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.7, -2.7, 3.7, 2.7],
+      "body": [-1.95, -2.45, 1.95, 2.45],
+      "pins_count": 8
+    },
+    {
+      "key": "SOIC-16_3.9x9.9mm_P1.27mm",
+      "library": "Package_SO",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_SO.pretty/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod",
+      "description": "SOIC, 16 Pin (JEDEC MS-012, variation AC, https://www.jedec.org/document_search?search_api_views_fulltext=MS-012, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/soic_narrow-r/r_16.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -4.445,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -3.175,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 3.175,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 4.445,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 4.445,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 3.175,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -0.635,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -1.905,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -3.175,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -4.445,
+          "w": 1.95,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.06, -5.06, 2.06, -5.06],
+          [-2.06, -5.005, -2.06, -5.06],
+          [-2.06, 5.06, -2.06, 5.005],
+          [2.06, -5.06, 2.06, -5.005],
+          [2.06, 5.005, 2.06, 5.06],
+          [2.06, 5.06, -2.06, 5.06]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.7, -5.2, 3.7, 5.2],
+      "body": [-1.95, -4.95, 1.95, 4.95],
+      "pins_count": 16
+    },
+    {
+      "key": "TSSOP-20_4.4x6.5mm_P0.65mm",
+      "library": "Package_SO",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_SO.pretty/TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "description": "TSSOP, 20 Pin (JEDEC MO-153 Var AC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.31, -3.385, 2.31, -3.385],
+          [2.31, 3.385, -2.31, 3.385]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.85, -3.5, 3.85, 3.5],
+      "body": [-2.2, -3.25, 2.2, 3.25],
+      "pins_count": 20
+    },
+    {
+      "key": "LQFP-48_7x7mm_P0.5mm",
+      "library": "Package_QFP",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_QFP.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod",
+      "description": "LQFP, 48 Pin (JEDEC MS-026 variation BBC, 1.40mm body thickness, https://www.jedec.org/document_search?search_api_views_fulltext=MS-026, https://www.analog.com/media/en/package-pcb-resources/package/pkg_pdf/ltc-legacy-lqfp/05081760_a_lx48.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -2.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -2.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -1.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -1.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -0.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": -0.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 0.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 0.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 1.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 1.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 2.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -4.1625,
+          "y": 2.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.25,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.75,
+          "y": 4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 2.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 2.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 1.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 1.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 0.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": 0.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -0.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -0.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -1.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "34",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -1.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "35",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -2.25,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "36",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 4.1625,
+          "y": -2.75,
+          "w": 1.475,
+          "h": 0.3,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "37",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "38",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "39",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "40",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "41",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "42",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "43",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "44",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "45",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "46",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "47",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.25,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "48",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.75,
+          "y": -4.1625,
+          "w": 0.3,
+          "h": 1.475,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-3.61, -3.61, -3.16, -3.61],
+          [-3.61, -3.16, -3.61, -3.61],
+          [-3.61, 3.61, -3.61, 3.16],
+          [-3.16, 3.61, -3.61, 3.61],
+          [3.16, -3.61, 3.61, -3.61],
+          [3.61, -3.61, 3.61, -3.16],
+          [3.61, 3.16, 3.61, 3.61],
+          [3.61, 3.61, 3.16, 3.61]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-5.15, -5.15, 5.15, 5.15],
+      "body": [-3.5, -3.5, 3.5, 3.5],
+      "pins_count": 48
+    },
+    {
+      "key": "D_SOD-323",
+      "library": "Diode_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Diode_SMD.pretty/D_SOD-323.kicad_mod",
+      "description": "SOD-323",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.05,
+          "y": 0.0,
+          "w": 0.6,
+          "h": 0.45,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.05,
+          "y": 0.0,
+          "w": 0.6,
+          "h": 0.45,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.61, -0.85, -1.61, 0.85],
+          [-1.61, -0.85, 1.05, -0.85],
+          [-1.61, 0.85, 1.05, 0.85]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-0.9, -0.7, 0.9, -0.7],
+          [-0.9, 0.7, -0.9, -0.7],
+          [-0.3, -0.35, -0.3, 0.35],
+          [-0.3, 0.0, -0.5, 0.0],
+          [-0.3, 0.0, 0.2, -0.35],
+          [0.2, -0.35, 0.2, 0.35],
+          [0.2, 0.0, 0.45, 0.0],
+          [0.2, 0.35, -0.3, 0.0],
+          [0.9, -0.7, 0.9, 0.7],
+          [0.9, 0.7, -0.9, 0.7]
+        ],
+        "rects": []
+      },
+      "courtyard": [-1.6, -0.95, 1.6, 0.95],
+      "body": [-0.9, -0.7, 0.9, 0.7],
+      "pins_count": 2
+    },
+    {
+      "key": "PinHeader_1x04_P2.54mm_Vertical",
+      "library": "Connector_PinHeader_2.54mm",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_PinHeader_2.54mm.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
+      "description": "Through hole straight pin header, 1x04, 2.54mm pitch, single row",
+      "attr": "through_hole",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 2.54,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "3",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 5.08,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "4",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 7.62,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.38, -1.38, 0.0, -1.38],
+          [-1.38, 0.0, -1.38, -1.38],
+          [-1.38, 1.27, -1.38, 9.0],
+          [-1.38, 1.27, 1.38, 1.27],
+          [-1.38, 9.0, 1.38, 9.0],
+          [1.38, 1.27, 1.38, 9.0]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.27, -0.635, -0.635, -1.27],
+          [-1.27, 8.89, -1.27, -0.635],
+          [-0.635, -1.27, 1.27, -1.27],
+          [1.27, -1.27, 1.27, 8.89],
+          [1.27, 8.89, -1.27, 8.89]
+        ],
+        "rects": []
+      },
+      "courtyard": [-1.77, -1.77, 1.77, 9.39],
+      "body": [-1.27, -1.27, 1.27, 8.89],
+      "pins_count": 4
+    },
+    {
+      "key": "PinHeader_1x08_P2.54mm_Vertical",
+      "library": "Connector_PinHeader_2.54mm",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_PinHeader_2.54mm.pretty/PinHeader_1x08_P2.54mm_Vertical.kicad_mod",
+      "description": "Through hole straight pin header, 1x08, 2.54mm pitch, single row",
+      "attr": "through_hole",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 2.54,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "3",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 5.08,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "4",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 7.62,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "5",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 10.16,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "6",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 12.7,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "7",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 15.24,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "8",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 17.78,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.38, -1.38, 0.0, -1.38],
+          [-1.38, 0.0, -1.38, -1.38],
+          [-1.38, 1.27, -1.38, 19.16],
+          [-1.38, 1.27, 1.38, 1.27],
+          [-1.38, 19.16, 1.38, 19.16],
+          [1.38, 1.27, 1.38, 19.16]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.27, -0.635, -0.635, -1.27],
+          [-1.27, 19.05, -1.27, -0.635],
+          [-0.635, -1.27, 1.27, -1.27],
+          [1.27, -1.27, 1.27, 19.05],
+          [1.27, 19.05, -1.27, 19.05]
+        ],
+        "rects": []
+      },
+      "courtyard": [-1.77, -1.77, 1.77, 19.55],
+      "body": [-1.27, -1.27, 1.27, 19.05],
+      "pins_count": 8
+    },
+    {
+      "key": "MountingHole_3.2mm_M3",
+      "library": "MountingHole",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/MountingHole.pretty/MountingHole_3.2mm_M3.kicad_mod",
+      "description": "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py",
+      "attr": "exclude_from_pos_files exclude_from_bom",
+      "pads": [
+        {
+          "number": "",
+          "type": "np_thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 3.2,
+          "h": 3.2,
+          "drill": "3.2",
+          "layers": ["*.Cu", "*.Mask"]
+        }
+      ],
+      "silk": {
+        "lines": [],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.45, -3.45, 3.45, 3.45],
+      "body": null,
+      "pins_count": 1
+    },
+    {
+      "key": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "library": "Crystal",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Crystal.pretty/Crystal_SMD_3225-4Pin_3.2x2.5mm.kicad_mod",
+      "description": "SMD3225/4, Crystal, 3.2x2.5mm package, SMD, http://www.txccrystal.com/images/pdf/7m-accuracy.pdf",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1,
+          "y": 0.85,
+          "w": 1.4,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1,
+          "y": 0.85,
+          "w": 1.4,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1,
+          "y": -0.85,
+          "w": 1.4,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1,
+          "y": -0.85,
+          "w": 1.4,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.06, -1.71, -2.06, 1.71],
+          [-2.06, 1.71, 2.06, 1.71]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-2.1, -1.75, 2.1, 1.75],
+      "body": [-1.6, -1.25, 1.6, 1.25],
+      "pins_count": 4
+    },
+    {
+      "key": "LED_0805_2012Metric",
+      "library": "LED_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/LED_SMD.pretty/LED_0805_2012Metric.kicad_mod",
+      "description": "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.0,
+          "w": 0.975,
+          "h": 1.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "w": 0.975,
+          "h": 1.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.685, -0.96, -1.685, 0.96],
+          [-1.685, 0.96, 1.0, 0.96],
+          [1.0, -0.96, -1.685, -0.96]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.0, -0.3, -1.0, 0.6],
+          [-1.0, 0.6, 1.0, 0.6],
+          [-0.7, -0.6, -1.0, -0.3],
+          [1.0, -0.6, -0.7, -0.6],
+          [1.0, 0.6, 1.0, -0.6]
+        ],
+        "rects": []
+      },
+      "courtyard": [-1.68, -0.95, 1.68, 0.95],
+      "body": [-1.0, -0.6, 1.0, 0.6],
+      "pins_count": 2
+    },
+    {
+      "key": "SOIC-8_5.3x6.2mm_P1.27mm",
+      "library": "Package_SO",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_SO.pretty/SOIC-8_5.3x6.2mm_P1.27mm.kicad_mod",
+      "description": "SOIC, 8 Pin (Texas Instruments (based on JEITA/EIAJ 08-001-BBA), 208 mils width, https://www.ti.com/lit/ml/msop001a/msop001a.pdf)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.5,
+          "y": -1.905,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.5,
+          "y": -0.635,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.5,
+          "y": 0.635,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -3.5,
+          "y": 1.905,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 3.5,
+          "y": 1.905,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 3.5,
+          "y": 0.635,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 3.5,
+          "y": -0.635,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 3.5,
+          "y": -1.905,
+          "w": 1.9,
+          "h": 0.6,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.76, -3.21, 2.76, -3.21],
+          [-2.76, -2.465, -2.76, -3.21],
+          [-2.76, 3.21, -2.76, 2.465],
+          [2.76, -3.21, 2.76, -2.465],
+          [2.76, 2.465, 2.76, 3.21],
+          [2.76, 3.21, -2.76, 3.21]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-4.7, -3.35, 4.7, 3.35],
+      "body": [-2.65, -3.1, 2.65, 3.1],
+      "pins_count": 8
+    },
+    {
+      "key": "QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm",
+      "library": "Package_DFN_QFN",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_DFN_QFN.pretty/QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm.kicad_mod",
+      "description": "QFN, 32 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/8008S.pdf#page=20)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.03,
+          "y": -1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.03,
+          "y": 0.0,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.03,
+          "y": 1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.0,
+          "y": -1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.0,
+          "y": 1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.03,
+          "y": -1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.03,
+          "y": 0.0,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.03,
+          "y": 1.03,
+          "w": 0.83,
+          "h": 0.83,
+          "rratio": 0.25,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": -1.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": -1.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": -0.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": -0.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": 0.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": 0.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": 1.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.4375,
+          "y": 1.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.75,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.25,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.75,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.25,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.25,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.75,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.25,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.75,
+          "y": 2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": 1.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": 1.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": 0.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": 0.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": -0.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": -0.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": -1.25,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.4375,
+          "y": -1.75,
+          "w": 0.875,
+          "h": 0.25,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.75,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.25,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.75,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.25,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "29",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.25,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "30",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.75,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "31",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.25,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "32",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.75,
+          "y": -2.4375,
+          "w": 0.25,
+          "h": 0.875,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 3.1,
+          "h": 3.1,
+          "layers": ["F.Cu", "F.Mask"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.61, -2.135, -2.61, -2.37],
+          [-2.61, 2.61, -2.61, 2.135],
+          [-2.313241, -2.61, -2.135, -2.61],
+          [-2.135, 2.61, -2.61, 2.61],
+          [2.135, -2.61, 2.61, -2.61],
+          [2.61, -2.61, 2.61, -2.135],
+          [2.61, 2.135, 2.61, 2.61],
+          [2.61, 2.61, 2.135, 2.61]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.13, -3.13, 3.13, 3.13],
+      "body": [-2.5, -2.5, 2.5, 2.5],
+      "pins_count": 42
+    },
+    {
+      "key": "SW_SPST_Omron_B3FS-100xP",
+      "library": "Button_Switch_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Button_Switch_SMD.pretty/SW_SPST_Omron_B3FS-100xP.kicad_mod",
+      "description": "Surface Mount Tactile Switch for High-Density Mounting, 3.1mm height, https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3fs.pdf",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -4.0,
+          "y": -2.25,
+          "angle": 180.0,
+          "w": 1.6,
+          "h": 1.4,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 4.0,
+          "y": -2.25,
+          "angle": 180.0,
+          "w": 1.6,
+          "h": 1.4,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -4.0,
+          "y": 2.25,
+          "angle": 180.0,
+          "w": 1.6,
+          "h": 1.4,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 4.0,
+          "y": 2.25,
+          "angle": 180.0,
+          "w": 1.6,
+          "h": 1.4,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-5.1, -3.3, -4.1, -3.3],
+          [-5.1, -2.3, -5.1, -3.3],
+          [-3.1, -1.3, -3.1, 1.3],
+          [2.9, -3.25, -2.9, -3.25],
+          [3.0, 3.25, -3.0, 3.25],
+          [3.1, -1.3, 3.1, 1.3]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-3.0, -3.15, 3.0, -3.15],
+          [-3.0, 3.15, -3.0, -3.15],
+          [3.0, -3.15, 3.0, 3.15],
+          [3.0, 3.15, -3.0, 3.15]
+        ],
+        "rects": [],
+        "circles": [
+          [0.0, 0.0, 1.5]
+        ]
+      },
+      "courtyard": [-5.05, -3.4, 5.05, 3.4],
+      "body": [-3.0, -3.15, 3.0, 3.15],
+      "pins_count": 4
+    },
+    {
+      "key": "D_SOD-123",
+      "library": "Diode_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Diode_SMD.pretty/D_SOD-123.kicad_mod",
+      "description": "SOD-123",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 0.9,
+          "h": 1.2,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 0.9,
+          "h": 1.2,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.36, -1.0, -2.36, 1.0],
+          [-2.36, -1.0, 1.65, -1.0],
+          [-2.36, 1.0, 1.65, 1.0]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.4, -0.9, 1.4, -0.9],
+          [-1.4, 0.9, -1.4, -0.9],
+          [-0.75, 0.0, -0.35, 0.0],
+          [-0.35, 0.0, -0.35, -0.55],
+          [-0.35, 0.0, -0.35, 0.55],
+          [-0.35, 0.0, 0.25, -0.4],
+          [0.25, -0.4, 0.25, 0.4],
+          [0.25, 0.0, 0.75, 0.0],
+          [0.25, 0.4, -0.35, 0.0],
+          [1.4, -0.9, 1.4, 0.9],
+          [1.4, 0.9, -1.4, 0.9]
+        ],
+        "rects": []
+      },
+      "courtyard": [-2.35, -1.15, 2.35, 1.15],
+      "body": [-1.4, -0.9, 1.4, 0.9],
+      "pins_count": 2
+    },
+    {
+      "key": "PinHeader_1x02_P2.54mm_Vertical",
+      "library": "Connector_PinHeader_2.54mm",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "description": "Through hole straight pin header, 1x02, 2.54mm pitch, single row",
+      "attr": "through_hole",
+      "pads": [
+        {
+          "number": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        },
+        {
+          "number": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 2.54,
+          "w": 1.7,
+          "h": 1.7,
+          "drill": "1.0",
+          "layers": ["*.Cu", "*.Mask"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-1.38, -1.38, 0.0, -1.38],
+          [-1.38, 0.0, -1.38, -1.38],
+          [-1.38, 1.27, -1.38, 3.92],
+          [-1.38, 1.27, 1.38, 1.27],
+          [-1.38, 3.92, 1.38, 3.92],
+          [1.38, 1.27, 1.38, 3.92]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-1.27, -0.635, -0.635, -1.27],
+          [-1.27, 3.81, -1.27, -0.635],
+          [-0.635, -1.27, 1.27, -1.27],
+          [1.27, -1.27, 1.27, 3.81],
+          [1.27, 3.81, -1.27, 3.81]
+        ],
+        "rects": []
+      },
+      "courtyard": [-1.77, -1.77, 1.77, 4.32],
+      "body": [-1.27, -1.27, 1.27, 3.81],
+      "pins_count": 2
+    },
+    {
+      "key": "TO-252-2",
+      "library": "Package_TO_SOT_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_TO_SOT_SMD.pretty/TO-252-2.kicad_mod",
+      "description": "TO-252/DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.415,
+          "y": -1.525,
+          "w": 3.05,
+          "h": 2.75,
+          "rratio": 0.090909,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.415,
+          "y": 1.525,
+          "w": 3.05,
+          "h": 2.75,
+          "rratio": 0.090909,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.935,
+          "y": -1.525,
+          "w": 3.05,
+          "h": 2.75,
+          "rratio": 0.090909,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.935,
+          "y": 1.525,
+          "w": 3.05,
+          "h": 2.75,
+          "rratio": 0.090909,
+          "layers": ["F.Paste"]
+        },
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -5.04,
+          "y": -2.28,
+          "w": 2.2,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.26,
+          "y": 0.0,
+          "w": 6.4,
+          "h": 5.8,
+          "rratio": 0.043103,
+          "layers": ["F.Cu", "F.Mask"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -5.04,
+          "y": 2.28,
+          "w": 2.2,
+          "h": 1.2,
+          "rratio": 0.208333,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-3.31, -3.45, -3.31, -3.18],
+          [-3.31, 3.45, -3.31, 3.18],
+          [3.11, -3.45, -3.31, -3.45],
+          [3.11, 3.45, -3.31, 3.45]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [
+          [-5.81, -2.655, -5.81, -1.905],
+          [-5.81, -1.905, -3.11, -1.905],
+          [-5.81, 1.905, -5.81, 2.655],
+          [-5.81, 2.655, -3.11, 2.655],
+          [-3.11, 1.905, -5.81, 1.905],
+          [-2.705, -2.655, -5.81, -2.655],
+          [3.11, -2.7, 4.11, -2.7],
+          [4.11, -2.7, 4.11, 2.7],
+          [4.11, 2.7, 3.11, 2.7]
+        ],
+        "rects": []
+      },
+      "courtyard": [-6.39, -3.5, 4.71, 3.5],
+      "body": [-5.81, -3.25, 4.11, 3.25],
+      "pins_count": 7
+    },
+    {
+      "key": "TSSOP-28_4.4x9.7mm_P0.65mm",
+      "library": "Package_SO",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_SO.pretty/TSSOP-28_4.4x9.7mm_P0.65mm.kicad_mod",
+      "description": "TSSOP, 28 Pin (JEDEC MO-153 Var AE https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)",
+      "attr": "smd",
+      "pads": [
+        {
+          "number": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -4.225,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -3.575,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": -0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "9",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "10",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "11",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "12",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "13",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 3.575,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "14",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.8625,
+          "y": 4.225,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "15",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 4.225,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "16",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 3.575,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "17",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "18",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "19",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "20",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "21",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": 0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "22",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -0.325,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "23",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -0.975,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "24",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -1.625,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "25",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -2.275,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "26",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -2.925,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "27",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -3.575,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        },
+        {
+          "number": "28",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.8625,
+          "y": -4.225,
+          "w": 1.475,
+          "h": 0.4,
+          "rratio": 0.25,
+          "layers": ["F.Cu", "F.Mask", "F.Paste"]
+        }
+      ],
+      "silk": {
+        "lines": [
+          [-2.31, -4.96, 2.31, -4.96],
+          [-2.31, -4.685, -2.31, -4.96],
+          [-2.31, 4.96, -2.31, 4.685],
+          [2.31, -4.96, 2.31, -4.685],
+          [2.31, 4.685, 2.31, 4.96],
+          [2.31, 4.96, -2.31, 4.96]
+        ],
+        "rects": [],
+        "circles": []
+      },
+      "fab": {
+        "lines": [],
+        "rects": []
+      },
+      "courtyard": [-3.85, -5.1, 3.85, 5.1],
+      "body": [-2.2, -4.85, 2.2, 4.85],
+      "pins_count": 28
+    }
+  ],
+  "skipped": [
+    {
+      "key": "QFN-32-1EP_5x5mm_P0.5mm_EP3.35x3.35mm",
+      "library": "Package_DFN_QFN",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_DFN_QFN.pretty/QFN-32-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.kicad_mod",
+      "reason": "HTTP 404 on both https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Package_DFN_QFN.pretty/QFN-32-1EP_5x5mm_P0.5mm_EP3.35x3.35mm.kicad_mod and the GitHub mirror (raw.githubusercontent.com/KiCad/kicad-footprints/master/...). No footprint with a 3.35x3.35mm exposed pad exists in Package_DFN_QFN.pretty; existing variants are EP3.1x3.1mm, EP3.3x3.3mm, EP3.45x3.45mm, EP3.6x3.6mm, EP3.65x3.65mm and EP3.7x3.7mm (plus HVQFN/VQFN/WQFN/TQFN and _ThermalVias versions). Nothing was substituted."
+    },
+    {
+      "key": "SW_SPST_Tactile_Omron_B3FS-1000P",
+      "library": "Button_Switch_SMD",
+      "source_url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Button_Switch_SMD.pretty/SW_SPST_Tactile_Omron_B3FS-1000P.kicad_mod",
+      "reason": "HTTP 404 on both GitLab master and the GitHub mirror. Button_Switch_SMD.pretty contains SW_SPST_Omron_B3FS-100xP, SW_SPST_Omron_B3FS-101xP and SW_SPST_Omron_B3FS-105xP instead ('x' = actuator/plating variant, so the 1000P part belongs to the 100xP family), but the requested name does not exist and was not substituted."
+    }
+  ]
+}
