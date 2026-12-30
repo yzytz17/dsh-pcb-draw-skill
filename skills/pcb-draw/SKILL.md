@@ -3,13 +3,25 @@ name: pcb-draw
 description: 画真实、可制造的 PCB —— 原理图、关键网络约束、布局、布线、DRC、KiCad 文件与 Gerber/坐标/BOM 打包。默认嘉立创EDA专业版（lceda-pro CLI 驱动已打开的桌面编辑器）；已有 KiCad 工程或需要程序化生成时用 pcbkit + kicad-cli。带甲虫飞控实测的端口化原理图风格、IPC-2221/JLCPCB 规则。Use when asked to design, draw, review or fabricate a PCB / 原理图 / 电路板, to route schematics into layout, or to check high-speed constraints.
 license: MIT
 metadata:
-  version: "2.0"
+  version: "2.1"
   author: dsh
   merged: "2026-12-18 整合 jlc-eda-schematic + pcb-schematic-high-speed"
+  priorities: "速度 > 美观 > 冗余够用（2026-12-31 用户要求）"
   requires: "python3 (numpy, Pillow); optional kicad-cli / lceda-pro desktop CLI"
 ---
 
 # PCB 绘制：原理图 → 布局 → 验证 → 生产文件
+
+## 设计优先级（最高规则，覆盖下文所有默认）
+
+在「这个工程 / 这个 scale」（小型自用板、嘉立创EDA 原理图为主）下，用户明确要求按下面顺序取舍，**冲突时序号小的胜出**：
+
+1. **速度第一** —— 尽快出图、出能打样的结果。优先批量脚本、复用现成网络名/端口模板；少来回确认、少做额外验证；先跑通再优化，不追求一次完美。
+2. **美观第二** —— 版式整齐：对齐网格、功能分块、信号流左→右、电源在上地在下；位号/值/网络名清晰可读，线短直不交叉，同类元件成行成列。
+3. **冗余「超过就好」** —— 载流、耐压、去耦、保护只要**高于**需求即可；不追求最优余量、不做冗余备份、不做多级保护、不过度降额。
+4. **不必纠结选型是否"合理/最优"** —— 能买到、能画、基本参数达标就行；小封装/低价的倾向保留，但不是硬约束，不为了"合理性"推翻已能用的方案。
+
+> 与下文「选型铁律」「原理图风格」「高速约束」「DRC 全过」等发生冲突时，**一律以本节 1→2→3 为准**。
 
 两条路线，先选路，再读对应的参考。**永远不要只凭"我画完了"交差**：每条路线都有独立的验收动作。
 
